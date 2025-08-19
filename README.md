@@ -34,7 +34,8 @@ The web app will run on `http://localhost:3000`.
 - Tech stack: Turborepo, pnpm, Next.js (App Router), TypeScript, Tailwind CSS.
 
 ### Screenshot
+[screen-capture.webm](https://github.com/user-attachments/assets/b2a063a9-f58b-4562-bcec-80112933d8f8)
 
-Add a screenshot of `/events` after running the app.
+
 
 
